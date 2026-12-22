@@ -43,8 +43,8 @@ importers:
         specifier: ^2.5.7
         version: 2.5.10
       '@navikt/aksel-stylelint':
-        specifier: ^8.15.0
-        version: 8.16.1
+        specifier: ^8.24.0
+        version: 8.24.0
       '@testing-library/jest-dom':
         specifier: ^6.9.1
         version: 6.9.1
@@ -722,8 +722,8 @@ packages:
   '@navikt/aksel-icons@8.24.0':
     resolution: {integrity: sha512-Idx1iSyyzP1cvc0p6bNo/aAMN23gdj1CBvP3OTbUSfy/PFJNCrd9B9PMpz5V+FMDtc4Ii1oH8TGtuUuZP3psSQ==, tarball: https://npm.pkg.github.com/download/@navikt/aksel-icons/8.24.0/428b0c6f7dd71d6014b3152ce86d389b88a912be}
 
-  '@navikt/aksel-stylelint@8.16.1':
-    resolution: {integrity: sha512-XpHoy0AIMvQipBUCaDDUuMSZ0e8VTZrtFDlgeYqEAPgAhx9dg3703WbJzrdJwvO1MnAkseORs3XuSXtdU1Ecig==, tarball: https://npm.pkg.github.com/download/@navikt/aksel-stylelint/8.16.1/05daca20158dff58b60340a2d08309f024d656cc}
+  '@navikt/aksel-stylelint@8.24.0':
+    resolution: {integrity: sha512-11s+W8obnIK0mEGe5mYUbr6JLIesxYS1imSBnyoqDaORI181MANNskujY4Fm+lN7Oh3Op0ZkatbmWGuGnztnCw==, tarball: https://npm.pkg.github.com/download/@navikt/aksel-stylelint/8.24.0/99606a5468edd943610c21a169519b2dd71b3704}
     engines: {node: '>=18.12.0'}
 
   '@navikt/arbeidsplassen-css@10.1.0':
@@ -2682,7 +2682,7 @@ snapshots:
 
   '@navikt/aksel-icons@8.24.0': {}
 
-  '@navikt/aksel-stylelint@8.16.1': {}
+  '@navikt/aksel-stylelint@8.24.0': {}
 
   '@navikt/arbeidsplassen-css@10.1.0': {}
 
