@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@navikt/aksel-icons':
-        specifier: ^8.16.1
-        version: 8.16.1
+        specifier: ^8.24.0
+        version: 8.24.0
       '@navikt/arbeidsplassen-css':
         specifier: ^10.1.0
         version: 10.1.0
@@ -715,9 +715,6 @@ packages:
     cpu: [x64]
     os: [linux]
     libc: [glibc]
-
-  '@navikt/aksel-icons@8.16.1':
-    resolution: {integrity: sha512-qrvaYi2tr2hClZXGnVMR+kgd3ruV5bPDIVz8dlQqkZ8RNA6Rd14HXZ0pQUvxyvAWS/NxdjaYAO3Cl1MpFRilAA==, tarball: https://npm.pkg.github.com/download/@navikt/aksel-icons/8.16.1/14a6bd35401f4ab289af18de58f94399d621ebf7}
 
   '@navikt/aksel-icons@8.24.0':
     resolution: {integrity: sha512-Idx1iSyyzP1cvc0p6bNo/aAMN23gdj1CBvP3OTbUSfy/PFJNCrd9B9PMpz5V+FMDtc4Ii1oH8TGtuUuZP3psSQ==, tarball: https://npm.pkg.github.com/download/@navikt/aksel-icons/8.24.0/428b0c6f7dd71d6014b3152ce86d389b88a912be}
@@ -2677,8 +2674,6 @@ snapshots:
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
-
-  '@navikt/aksel-icons@8.16.1': {}
 
   '@navikt/aksel-icons@8.24.0': {}
 
