@@ -12,8 +12,8 @@ importers:
         specifier: ^8.16.1
         version: 8.16.1
       '@navikt/arbeidsplassen-css':
-        specifier: ^10.0.8
-        version: 10.0.8
+        specifier: ^10.1.0
+        version: 10.1.0
       '@navikt/arbeidsplassen-react':
         specifier: ^11.0.1
         version: 11.0.1(zod@4.4.3)
@@ -726,8 +726,8 @@ packages:
     resolution: {integrity: sha512-XpHoy0AIMvQipBUCaDDUuMSZ0e8VTZrtFDlgeYqEAPgAhx9dg3703WbJzrdJwvO1MnAkseORs3XuSXtdU1Ecig==, tarball: https://npm.pkg.github.com/download/@navikt/aksel-stylelint/8.16.1/05daca20158dff58b60340a2d08309f024d656cc}
     engines: {node: '>=18.12.0'}
 
-  '@navikt/arbeidsplassen-css@10.0.8':
-    resolution: {integrity: sha512-ekUEFeFJg8Z/uk4U2QrktLZLfuWF/pH7Wf4gMb90wSOZ9TBjj1pJf2ZT6mTwGE1IXn9rXj8AMZmsiCjApeB3Ew==, tarball: https://npm.pkg.github.com/download/@navikt/arbeidsplassen-css/10.0.8/dbe79bcffeb85569417e1deb0005c6efeff3ece6}
+  '@navikt/arbeidsplassen-css@10.1.0':
+    resolution: {integrity: sha512-G/srG54podL4xuo+CSIdPQFhRftnpQoC95MRQ5Vt5EZ/LEdTzuHA2CCnXjG4T93YzCkWdj4UbuhPhZTUt6I8KQ==, tarball: https://npm.pkg.github.com/download/@navikt/arbeidsplassen-css/10.1.0/fccc6cd8f224798470f759224071ed11a224df3f}
 
   '@navikt/arbeidsplassen-react@11.0.1':
     resolution: {integrity: sha512-5JDQkaT0qDBixORcdRgcw0CktfzKdXk6vbKyKIYJPGNSTcre7+zsELRyg8Kler4ECEycKtHk3AE7RRUgQPgwkw==, tarball: https://npm.pkg.github.com/download/@navikt/arbeidsplassen-react/11.0.1/5877dbdc82cdf214d591d1c4ad7d5ed1e45650e8}
@@ -2684,7 +2684,7 @@ snapshots:
 
   '@navikt/aksel-stylelint@8.16.1': {}
 
-  '@navikt/arbeidsplassen-css@10.0.8': {}
+  '@navikt/arbeidsplassen-css@10.1.0': {}
 
   '@navikt/arbeidsplassen-react@11.0.1(zod@4.4.3)':
     dependencies:
