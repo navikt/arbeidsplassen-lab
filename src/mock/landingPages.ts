@@ -1,13 +1,7 @@
 export type LandingTone = "blue" | "green" | "peach" | "pink";
 
 export type LandingIllustration =
-    | "celebrating"
-    | "envelope"
-    | "figures-high-five"
-    | "figures-side-by-side"
-    | "magnifier"
-    | "waving"
-    | "worried";
+    "celebrating" | "envelope" | "figures-high-five" | "figures-side-by-side" | "magnifier" | "waving" | "worried";
 
 export type LandingHeroData = {
     id: string;
