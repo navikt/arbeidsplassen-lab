@@ -80,16 +80,7 @@ export const employerBadgeIds = [
 export type EmployerBadgeId = (typeof employerBadgeIds)[number];
 
 export type BadgeIconName =
-    | "car"
-    | "lightning"
-    | "trend"
-    | "plant"
-    | "door"
-    | "repeat"
-    | "chat"
-    | "star"
-    | "clock"
-    | "location";
+    "car" | "lightning" | "trend" | "plant" | "door" | "repeat" | "chat" | "star" | "clock" | "location";
 
 export type EmployerBadgeStatus = "earned" | "progress" | "unavailable";
 
